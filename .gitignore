@@ -1,0 +1,29 @@
+# Compilados Maven
+target/
+
+# Maven Wrapper (no necesario, se requiere Maven instalado)
+mvnw
+mvnw.cmd
+.mvn/
+
+# Archivos de clase Java
+*.class
+
+# Archivos de log
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# Configuración local de Claude Code
+.claude/
+
+# GitHub workflows (no necesarios para el proyecto)
+.github/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
